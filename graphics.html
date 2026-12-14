@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fi">
+ <!-- SIVUN ASETUKSET: kieli, merkisto, mobiilin nayttokoko, otsikko ja CSS-tyylitiedosto. -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Tietokoneen osien maailma: Näytönohjaimet (GPU)" name="description"/>
+  <title>
+   Näytönohjaimet (GPU) | Tietokoneen komponenttien maailma
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Siirry sisältöön
+  </a>
+  <!-- YLAPALKKI: sama navigaatio kaikilla sivuilla; linkit avaavat eri HTML-tiedostot. -->
+  <header class="site-header">
+   <nav aria-label="Päänavigaatio" class="wrap nav">
+    <a class="brand" href="index.html">
+     Tietokoneen komponenttien maailma
+    </a>
+    <div class="links">
+     <a href="index.html">
+      Etusivu
+     </a>
+     <a href="processors.html">
+      Prosessorit
+     </a>
+     <a aria-current="page" href="graphics.html">
+      Näytönohjaimet
+     </a>
+     <a href="motherboard.html">
+      Emolevyt
+     </a>
+     <a href="memory.html">
+      RAM-muisti
+     </a>
+     <a href="storage.html">
+      SSD ja HDD
+     </a>
+     <a href="kokoaminen.html">
+      Tietokoneen kokoaminen
+     </a>
+    </div>
+   </nav>
+  </header>
+  <!-- PAASISALTO: sivun varsinainen tietosisalto alkaa tasta. -->
+  <main id="main">
+   <!-- ESITTELYALUE: sivun iso otsikko ja lyhyt kuvaus. -->
+   <section class="hero">
+    <div class="wrap">
+     <p class="eyebrow">
+      Tietokoneen osat helposti selitettynä
+     </p>
+     <h1>
+      Näytönohjaimet (GPU)
+     </h1>
+     <p class="lead">
+      Näytönohjain vastaa kuvan tuottamisesta näytölle. Sen sisällä oleva grafiikkasuoritin eli GPU laskee esimerkiksi pelien hahmoja, maisemia, varjoja ja valoja.
+     </p>
+    </div>
+   </section>
+   <!-- SISALTOKORTIT: komponenttien selitykset, kuvat ja ominaisuudet. -->
+   <div class="wrap content">
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mitä näytönohjain tekee?
+     </h2>
+     <p>
+      Kun pelissä käännyt nopeasti, näytönohjaimen täytyy piirtää uusi kuva yhä uudelleen. FPS kertoo, kuinka monta kuvaa syntyy sekunnissa. Esimerkiksi 60 FPS tarkoittaa 60 kuvaa sekunnissa. Näytönohjaimessa on usein omaa muistia eli VRAM-muistia, jossa voidaan säilyttää esimerkiksi pelin kuvatekstuureja. Tarkempi 4K-kuva sisältää enemmän pikseleitä kuin 1080p-kuva, joten sen piirtäminen vaatii yleensä enemmän tehoa.
+     </p>
+    </section>
+    <h2>
+     NVIDIA GeForce
+    </h2>
+    <!-- KORTTIRUUDUKKO: CSS asettelee kortit vierekkain tai puhelimella allekkain. -->
+    <div class="grid">
+     <!-- TIETOKORTTI: GeForce RTX 5090. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card nvidia">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="GeForce RTX 5090" height="420" loading="lazy" src="images/rtx5090.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        GeForce RTX 5090
+       </h3>
+       <p>
+        RTX 5090 on erittäin tehokas NVIDIA-näytönohjain. Sen suuri videomuisti sopii esimerkiksi tarkkaan 4K-grafiikkaan ja vaativaan kuvankäsittelyyn. Kuvassa on ASUS ROG Astral -versio tästä mallista.
+       </p>
+       <ul>
+        <li>
+         32 Gt GDDR7-videomuistia
+        </li>
+        <li>
+         21 760 CUDA-ydintä
+        </li>
+        <li>
+         Blackwell-arkkitehtuuri
+        </li>
+       </ul>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: GeForce RTX 5080. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card nvidia">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="GeForce RTX 5080" height="420" loading="lazy" src="images/5080.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        GeForce RTX 5080
+       </h3>
+       <p>
+        RTX 5080 on toinen tehokas NVIDIA RTX 50 -sarjan näytönohjain. Se pystyy käsittelemään vaativia pelejä ja grafiikkaa. Kuvassa näkyy Gigabyten valmistama versio.
+       </p>
+       <ul>
+        <li>
+         16 Gt GDDR7-videomuistia
+        </li>
+        <li>
+         10 752 CUDA-ydintä
+        </li>
+        <li>
+         DLSS-tuki
+        </li>
+       </ul>
+      </div>
+     </article>
+    </div>
+    <h2>
+     AMD Radeon
+    </h2>
+    <!-- KORTTIRUUDUKKO: CSS asettelee kortit vierekkain tai puhelimella allekkain. -->
+    <div class="grid">
+     <!-- TIETOKORTTI: Radeon RX 9070 XT. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card amd">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="Radeon RX 9070 XT" height="420" loading="lazy" src="images/9070xt.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        Radeon RX 9070 XT
+       </h3>
+       <p>
+        RX 9070 XT on AMD:n tehokas näytönohjain. Se soveltuu esimerkiksi 1440p-pelaamiseen korkeilla grafiikka-asetuksilla. Kuvassa on PowerColor Hellhound -malli.
+       </p>
+       <ul>
+        <li>
+         16 Gt GDDR6-videomuistia
+        </li>
+        <li>
+         64 laskentayksikköä
+        </li>
+        <li>
+         RDNA 4 -arkkitehtuuri
+        </li>
+       </ul>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: Radeon RX 9070. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card amd">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="Radeon RX 9070" height="420" loading="lazy" src="images/9070.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        Radeon RX 9070
+       </h3>
+       <p>
+        RX 9070 kuuluu samaan AMD Radeon -sarjaan kuin XT-malli, mutta siinä on vähemmän laskentayksiköitä. Se sopii moniin nykyaikaisiin peleihin. Kuvassa on Gigabyte Gaming OC -versio.
+       </p>
+       <ul>
+        <li>
+         16 Gt GDDR6-videomuistia
+        </li>
+        <li>
+         56 laskentayksikköä
+        </li>
+        <li>
+         RDNA 4 -arkkitehtuuri
+        </li>
+       </ul>
+      </div>
+     </article>
+    </div>
+    <div class="info">
+     <strong>
+      Muista:
+     </strong>
+     NVIDIAn CUDA-ytimiä ja AMD:n laskentayksiköitä ei voi verrata suoraan toisiinsa.
+    </div>
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mitä eroa on CPU:lla ja GPU:lla?
+     </h2>
+     <p>
+      Prosessori hoitaa monenlaisia ohjelmien tehtäviä. Grafiikkasuoritin taas on suunniteltu tekemään paljon samankaltaisia laskuja rinnakkain. Siksi GPU sopii hyvin kuvien ja 3D-grafiikan laskemiseen.
+     </p>
+    </section>
+   </div>
+  </main>
+  <!-- ALATUNNISTE: valmistajien linkit ja lahdesivun linkki. -->
+  <footer>
+   <div class="wrap">
+    <p>
+     Tietokoneen komponenttien maailma
+    </p>
+    <p>
+     Lisätietoa:
+     <a href="https://www.amd.com/">
+      AMD
+     </a>
+     ·
+     <a href="https://www.intel.com/">
+      Intel
+     </a>
+     ·
+     <a href="https://www.nvidia.com/">
+      NVIDIA
+     </a>
+    </p>
+    <p>
+     <a href="lahteet.html">
+      Tietolähteet: Wikipedia ja valmistajat
+     </a>
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fi">
+ <!-- SIVUN ASETUKSET: kieli, merkisto, mobiilin nayttokoko, otsikko ja CSS-tyylitiedosto. -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Tietokoneen osien maailma: RAM-muisti" name="description"/>
+  <title>
+   RAM-muisti | Tietokoneen komponenttien maailma
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Siirry sisältöön
+  </a>
+  <!-- YLAPALKKI: sama navigaatio kaikilla sivuilla; linkit avaavat eri HTML-tiedostot. -->
+  <header class="site-header">
+   <nav aria-label="Päänavigaatio" class="wrap nav">
+    <a class="brand" href="index.html">
+     Tietokoneen komponenttien maailma
+    </a>
+    <div class="links">
+     <a href="index.html">
+      Etusivu
+     </a>
+     <a href="processors.html">
+      Prosessorit
+     </a>
+     <a href="graphics.html">
+      Näytönohjaimet
+     </a>
+     <a href="motherboard.html">
+      Emolevyt
+     </a>
+     <a aria-current="page" href="memory.html">
+      RAM-muisti
+     </a>
+     <a href="storage.html">
+      SSD ja HDD
+     </a>
+     <a href="kokoaminen.html">
+      Tietokoneen kokoaminen
+     </a>
+    </div>
+   </nav>
+  </header>
+  <!-- PAASISALTO: sivun varsinainen tietosisalto alkaa tasta. -->
+  <main id="main">
+   <!-- ESITTELYALUE: sivun iso otsikko ja lyhyt kuvaus. -->
+   <section class="hero">
+    <div class="wrap">
+     <p class="eyebrow">
+      Tietokoneen osat helposti selitettynä
+     </p>
+     <h1>
+      RAM-muisti
+     </h1>
+     <p class="lead">
+      RAM on tietokoneen nopeaa työmuistia. Kun avaat ohjelman, sen tarvitsemia tietoja siirretään RAM-muistiin, jotta prosessori saa ne nopeasti käyttöönsä.
+     </p>
+    </div>
+   </section>
+   <!-- SISALTOKORTIT: komponenttien selitykset, kuvat ja ominaisuudet. -->
+   <div class="wrap content">
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mihin RAM-muistia tarvitaan?
+     </h2>
+     <p>
+      RAM-muistia voi ajatella työpöytänä. Kun pöydällä on tarpeeksi tilaa, voit pitää monta kirjaa ja paperia esillä yhtä aikaa. Samalla tavalla suurempi RAM-muisti auttaa tietokonetta pitämään useita ohjelmia käynnissä. RAM on kuitenkin väliaikaista muistia: kun tietokone sammutetaan, sen sisältö katoaa. Kuvat, pelit ja asiakirjat säilyvät SSD- tai HDD-asemalla, eivät RAM-muistissa.
+     </p>
+    </section>
+    <!-- KORTTIRUUDUKKO: CSS asettelee kortit vierekkain tai puhelimella allekkain. -->
+    <div class="grid">
+     <!-- TIETOKORTTI: DDR4-muisti. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="DDR4-muisti" height="420" loading="lazy" src="images/ddr4.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        DDR4-muisti
+       </h3>
+       <p>
+        DDR4 on yksi RAM-muistin sukupolvista. Sitä käytetään edelleen monissa tietokoneissa. DDR4-muistikampa ei sovi DDR5-muistipaikkaan, vaikka molemmat näyttävät melko samanlaisilta.
+       </p>
+       <ul>
+        <li>
+         Kapasiteetti ilmoitetaan gigatavuina (Gt)
+        </li>
+        <li>
+         Ei sovi DDR5-muistipaikkaan
+        </li>
+       </ul>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: DDR5-muisti. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="DDR5-muisti" height="420" loading="lazy" src="images/ddr5.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        DDR5-muisti
+       </h3>
+       <p>
+        DDR5 on DDR4:ää uudempi muistityyppi. Se mahdollistaa suuremmat tiedonsiirtonopeudet, mutta vaatii sitä tukevan emolevyn ja prosessorin. Kuvassa on kaksi Patriot Viper -muistikampaa.
+       </p>
+       <ul>
+        <li>
+         Suuremmat mahdolliset tiedonsiirtonopeudet kuin DDR4:llä
+        </li>
+        <li>
+         Emolevyn täytyy tukea DDR5-muistia
+        </li>
+       </ul>
+      </div>
+     </article>
+    </div>
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mitä eroa on DDR4:llä ja DDR5:llä?
+     </h2>
+     <p>
+      DDR4 ja DDR5 ovat kaksi eri RAM-sukupolvea. DDR5 pystyy siirtämään tietoa suuremmalla nopeudella, mutta se ei automaattisesti tee jokaisesta ohjelmasta huomattavasti nopeampaa. Muistin määrällä on usein enemmän merkitystä silloin, kun monta ohjelmaa on auki.
+     </p>
+    </section>
+   </div>
+  </main>
+  <!-- ALATUNNISTE: valmistajien linkit ja lahdesivun linkki. -->
+  <footer>
+   <div class="wrap">
+    <p>
+     Tietokoneen komponenttien maailma
+    </p>
+    <p>
+     Lisätietoa:
+     <a href="https://www.amd.com/">
+      AMD
+     </a>
+     ·
+     <a href="https://www.intel.com/">
+      Intel
+     </a>
+     ·
+     <a href="https://www.nvidia.com/">
+      NVIDIA
+     </a>
+    </p>
+    <p>
+     <a href="lahteet.html">
+      Tietolähteet: Wikipedia ja valmistajat
+     </a>
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

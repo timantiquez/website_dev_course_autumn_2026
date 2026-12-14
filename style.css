@@ -1,0 +1,284 @@
+/* TIETOKONEEN KOMPONENTTIEN MAAILMA - TYYLITIEDOSTO */
+/* Muokkaa vareja :root-osiossa. Muutokset vaikuttavat koko sivustoon. */
+
+:root {
+    --bg:#181b22;
+    --panel:#252a34;
+    --line:#424955;
+    --text:#f5f5f5;
+    --muted:#d1d5db;
+    --accent:#7cb9e8;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+body {
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font:16px/1.65 system-ui,-apple-system,Segoe UI,Arial,sans-serif;
+}
+
+a {
+    color:var(--accent);
+}
+
+.wrap {
+    width:min(1100px,92%);
+    margin:auto;
+}
+
+/* YLAPALKKI: navigaation tausta ja reunaviiva. */
+.site-header {
+    background:#20242d;
+    border-bottom:1px solid var(--line);
+}
+
+/* NAVIGOINTI: linkit ja logo asetellaan rinnakkain. */
+.nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    flex-wrap:wrap;
+    padding:15px 0;
+}
+
+.brand {
+    font-size:1.25rem;
+    font-weight:800;
+    color:white;
+    text-decoration:none;
+}
+
+.brand span {
+    color:var(--accent);
+}
+
+/* NAVIGOINTILINKIT: valikon painikkeet ja aktiivinen sivu. */
+.links {
+    display:flex;
+    flex-wrap:wrap;
+    gap:3px;
+}
+
+.links a {
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    padding:7px 10px;
+}
+
+.links a:hover,.links a[aria-current=page] {
+    background:#374453;
+}
+
+/* SIVUN ALKUOSA: suuri otsikkoalue. */
+.hero {
+    padding:58px 0;
+    background:linear-gradient(115deg,#303741,#181b22);
+}
+
+.eyebrow {
+    color:#b6cfe2;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    font-size:.83rem;
+    font-weight:700;
+}
+
+h1 {
+    font-size:clamp(2.15rem,5vw,3.7rem);
+    line-height:1.12;
+    margin:9px 0 20px;
+}
+
+h2 {
+    font-size:clamp(1.5rem,3vw,2rem);
+    margin:36px 0 18px;
+    line-height:1.25;
+}
+
+.lead {
+    font-size:1.2rem;
+    color:var(--muted);
+    max-width:760px;
+}
+
+/* PAASISALLON SISENNYS: tilaa sisallon ymparille. */
+.content {
+    padding:28px 0 58px;
+}
+
+/* KORTTIEN ASETTELU: kaksi saraketta levealla naytolla. */
+.grid {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:22px;
+}
+
+/* TIETOKORTTI: reunat, tausta ja pyoristetyt kulmat. */
+.card {
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+    min-width:0;
+}
+
+/* KUVAT: sama koko ja kuvasuhteen sailyttaminen. */
+.card img {
+    display:block;
+    width:100%;
+    height:265px;
+    object-fit:contain;
+    background:#fff;
+    padding:12px;
+}
+
+/* KORTIN SISALTO: tekstin sisennykset. */
+.card-content {
+    padding:20px;
+}
+
+.card h3 {
+    font-size:1.35rem;
+    line-height:1.35;
+    margin:0 0 10px;
+}
+
+.card p,.explain p {
+    color:var(--muted);
+}
+
+.card ul {
+    padding-left:20px;
+}
+
+.card li {
+    margin:6px 0;
+}
+
+.card-link {
+    font-weight:700;
+}
+
+/* AMD-KORTIT: punainen valmistajakohtainen tausta. */
+.amd {
+    background:linear-gradient(145deg,#3d1e29,#261a26);
+    border-color:#a94756;
+}
+
+/* INTEL-KORTIT: sininen valmistajakohtainen tausta. */
+.intel {
+    background:linear-gradient(145deg,#153955,#14273e);
+    border-color:#397eaf;
+}
+
+/* NVIDIA-KORTIT: vihrea valmistajakohtainen tausta. */
+.nvidia {
+    background:linear-gradient(145deg,#274521,#192d23);
+    border-color:#70a53f;
+}
+
+/* SELITYSTEKSTIT: kappaleiden leveys. */
+.explain {
+    max-width:860px;
+}
+
+.small {
+    font-size:.82rem;
+}
+
+/* LISATIETOLAATIKKO: korostettu huomio. */
+.info {
+    margin-top:28px;
+    padding:20px 24px;
+    border-left:4px solid var(--accent);
+    background:#303a45;
+    border-radius:4px;
+}
+
+/* ALATUNNISTE: sivun lopun linkit ja tiedot. */
+footer {
+    border-top:1px solid var(--line);
+    padding:22px 0;
+    color:var(--muted);
+}
+
+footer p {
+    margin:5px 0;
+}
+
+/* SAAVUTETTAVUUS: nappaimistolla siirtyminen suoraan sisaltoon. */
+.skip {
+    position:absolute;
+    left:-9999px;
+}
+
+.skip:focus {
+    left:10px;
+    top:10px;
+    background:white;
+    color:black;
+    padding:10px;
+    z-index:5;
+}
+
+:focus-visible {
+    outline:3px solid #ffcb55;
+    outline-offset:3px;
+}
+
+/* MOBIILINAKYMA: alle 720 px naytoilla kortit ovat yhdessa sarakkeessa. */
+@media (max-width: 720px) {
+    .grid {
+        grid-template-columns:1fr;
+    }
+    .nav {
+        align-items:flex-start;
+        flex-direction:column;
+    }
+    .links a {
+        padding:5px 7px;
+    }
+    .hero {
+        padding:42px 0;
+    }
+    .card img {
+        height:220px;
+    }
+}
+
+/* VIDEO-OSIOT: Jokainen video saa oman selkean alueensa. */
+.video-section { max-width: 900px; margin: 3rem auto; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.video-section p { color: var(--muted); }
+/* VIDEO-KEHYS: aspect-ratio tekee 16:9-videosta responsiivisen. */
+.video-frame { width: 100%; aspect-ratio: 16 / 9; background: #080a0f; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-link { font-size: .9rem; }
+
+/* MOBIILIYSTAVALLISET VIDEOT: rajoittaa leveyden ja pitaa 16:9-kuvasuhteen. */
+.video-section { width: 100%; min-width: 0; }
+.video-frame { position: relative; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; height: auto; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* KAPEAT NAYTOT: pienempi vali videoiden ja otsikoiden ymparilla. */
+@media (max-width: 720px) {
+    .video-section { margin: 2rem 0; padding-bottom: 1.4rem; }
+    .video-section h2 { font-size: 1.35rem; margin: 0 0 .75rem; }
+    .video-section p { margin: .6rem 0 1rem; }
+    .video-frame { border-radius: 8px; }
+    .links { width: 100%; }
+    .links a { overflow-wrap: anywhere; }
+}
+/* ERITTAIN KAPEAT PUHELIMET: estetaan vaakasuuntainen vieritys. */
+@media (max-width: 380px) {
+    .video-section h2 { font-size: 1.2rem; }
+    .video-section { margin: 1.6rem 0; }
+}

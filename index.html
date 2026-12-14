@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fi">
+ <!-- SIVUN ASETUKSET: kieli, merkisto, mobiilin nayttokoko, otsikko ja CSS-tyylitiedosto. -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Tietokoneen osien maailma: Tietokoneen osien maailma" name="description"/>
+  <title>
+   Etusivu | Tietokoneen komponenttien maailma
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Siirry sisältöön
+  </a>
+  <!-- YLAPALKKI: sama navigaatio kaikilla sivuilla; linkit avaavat eri HTML-tiedostot. -->
+  <header class="site-header">
+   <nav aria-label="Päänavigaatio" class="wrap nav">
+    <a class="brand" href="index.html">
+     Tietokoneen komponenttien maailma
+    </a>
+    <div class="links">
+     <a aria-current="page" href="index.html">
+      Etusivu
+     </a>
+     <a href="processors.html">
+      Prosessorit
+     </a>
+     <a href="graphics.html">
+      Näytönohjaimet
+     </a>
+     <a href="motherboard.html">
+      Emolevyt
+     </a>
+     <a href="memory.html">
+      RAM-muisti
+     </a>
+     <a href="storage.html">
+      SSD ja HDD
+     </a>
+     <a href="kokoaminen.html">
+      Tietokoneen kokoaminen
+     </a>
+    </div>
+   </nav>
+  </header>
+  <!-- PAASISALTO: sivun varsinainen tietosisalto alkaa tasta. -->
+  <main id="main">
+   <!-- ESITTELYALUE: sivun iso otsikko ja lyhyt kuvaus. -->
+   <section class="hero">
+    <div class="wrap">
+     <p class="eyebrow">
+      Tietokoneen osat helposti selitettynä
+     </p>
+     <h1>
+      Tutustu tietokoneen tärkeimpiin osiin
+     </h1>
+     <p class="lead">
+      Tietokoneessa on monta erilaista osaa, ja jokaisella niistä on oma tehtävänsä. Tällä sivustolla näet, miltä osat näyttävät ja mitä ne oikeastaan tekevät.
+     </p>
+    </div>
+   </section>
+   <!-- SISALTOKORTIT: komponenttien selitykset, kuvat ja ominaisuudet. -->
+   <div class="wrap content">
+    <!-- KORTTIRUUDUKKO: CSS asettelee kortit vierekkain tai puhelimella allekkain. -->
+    <div class="grid">
+     <!-- TIETOKORTTI: Prosessorit. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <div class="card-content">
+       <h3>
+        Prosessorit
+       </h3>
+       <p>
+        AMD ja Intel: tietokoneen laskentatyö.
+       </p>
+       <a class="card-link" href="processors.html">
+        Tutustu osaan →
+       </a>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: Näytönohjaimet. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <div class="card-content">
+       <h3>
+        Näytönohjaimet
+       </h3>
+       <p>
+        NVIDIA ja AMD: pelien kuvat ja grafiikka.
+       </p>
+       <a class="card-link" href="graphics.html">
+        Tutustu osaan →
+       </a>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: Emolevyt. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <div class="card-content">
+       <h3>
+        Emolevyt
+       </h3>
+       <p>
+        Osien liitännät ja prosessorikanta.
+       </p>
+       <a class="card-link" href="motherboard.html">
+        Tutustu osaan →
+       </a>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: RAM-muisti. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <div class="card-content">
+       <h3>
+        RAM-muisti
+       </h3>
+       <p>
+        DDR4 ja DDR5: ohjelmien työtila.
+       </p>
+       <a class="card-link" href="memory.html">
+        Tutustu osaan →
+       </a>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: SSD ja HDD. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <div class="card-content">
+       <h3>
+        SSD ja HDD
+       </h3>
+       <p>
+        mSATA, NVMe ja perinteinen kiintolevy.
+       </p>
+       <a class="card-link" href="storage.html">
+        Tutustu osaan →
+       </a>
+      </div>
+     </article>
+    </div>
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mitä tietokoneen sisällä tapahtuu?
+     </h2>
+     <p>
+      Kun avaat pelin, se luetaan ensin tallennuslaitteelta keskusmuistiin. Prosessori käsittelee pelin ohjeita ja tapahtumia. Näytönohjain puolestaan laskee ruudulla näkyvän kuvan. Emolevy yhdistää nämä osat, jotta ne voivat toimia yhdessä. Kaikkien osien ei siis tarvitse olla mahdollisimman tehokkaita. Tärkeintä on ymmärtää, mihin niitä tarvitaan.
+     </p>
+    </section>
+    <div class="info">
+     Tämä sivusto kertoo tietokoneen komponenteista, niiden tehtävistä ja eroista. Tarkoitus on ymmärtää osia, ei opetella kokoamaan tietokonetta.
+    </div>
+   </div>
+  </main>
+  <!-- ALATUNNISTE: valmistajien linkit ja lahdesivun linkki. -->
+  <footer>
+   <div class="wrap">
+    <p>
+     Tietokoneen komponenttien maailma
+    </p>
+    <p>
+     Lisätietoa:
+     <a href="https://www.amd.com/">
+      AMD
+     </a>
+     ·
+     <a href="https://www.intel.com/">
+      Intel
+     </a>
+     ·
+     <a href="https://www.nvidia.com/">
+      NVIDIA
+     </a>
+    </p>
+    <p>
+     <a href="lahteet.html">
+      Tietolähteet: Wikipedia ja valmistajat
+     </a>
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

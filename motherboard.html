@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fi">
+ <!-- SIVUN ASETUKSET: kieli, merkisto, mobiilin nayttokoko, otsikko ja CSS-tyylitiedosto. -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Tietokoneen osien maailma: Emolevyt" name="description"/>
+  <title>
+   Emolevyt | Tietokoneen komponenttien maailma
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Siirry sisältöön
+  </a>
+  <!-- YLAPALKKI: sama navigaatio kaikilla sivuilla; linkit avaavat eri HTML-tiedostot. -->
+  <header class="site-header">
+   <nav aria-label="Päänavigaatio" class="wrap nav">
+    <a class="brand" href="index.html">
+     Tietokoneen komponenttien maailma
+    </a>
+    <div class="links">
+     <a href="index.html">
+      Etusivu
+     </a>
+     <a href="processors.html">
+      Prosessorit
+     </a>
+     <a href="graphics.html">
+      Näytönohjaimet
+     </a>
+     <a aria-current="page" href="motherboard.html">
+      Emolevyt
+     </a>
+     <a href="memory.html">
+      RAM-muisti
+     </a>
+     <a href="storage.html">
+      SSD ja HDD
+     </a>
+     <a href="kokoaminen.html">
+      Tietokoneen kokoaminen
+     </a>
+    </div>
+   </nav>
+  </header>
+  <!-- PAASISALTO: sivun varsinainen tietosisalto alkaa tasta. -->
+  <main id="main">
+   <!-- ESITTELYALUE: sivun iso otsikko ja lyhyt kuvaus. -->
+   <section class="hero">
+    <div class="wrap">
+     <p class="eyebrow">
+      Tietokoneen osat helposti selitettynä
+     </p>
+     <h1>
+      Emolevyt
+     </h1>
+     <p class="lead">
+      Emolevy on tietokoneen suuri piirilevy. Se yhdistää prosessorin, muistin, näytönohjaimen ja tallennuslaitteet toisiinsa.
+     </p>
+    </div>
+   </section>
+   <!-- SISALTOKORTIT: komponenttien selitykset, kuvat ja ominaisuudet. -->
+   <div class="wrap content">
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mikä emolevy oikein on?
+     </h2>
+     <p>
+      Emolevyssä on eri osille omat paikkansa. Prosessori asetetaan prosessorikantaan, RAM-muistikammat muistipaikkoihin ja näytönohjain tavallisesti PCIe-liitäntään. Pieni M.2 SSD voi puolestaan tulla suoraan emolevyn M.2-paikkaan. Emolevyssä on myös esimerkiksi USB-liitäntöjä. Kaikki emolevyt eivät sovi kaikille prosessoreille, sillä prosessorikantoja ja muistityyppejä on erilaisia.
+     </p>
+    </section>
+    <!-- KORTTIRUUDUKKO: CSS asettelee kortit vierekkain tai puhelimella allekkain. -->
+    <div class="grid">
+     <!-- TIETOKORTTI: ASUS TUF Gaming B850-E WiFi. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="ASUS TUF Gaming B850-E WiFi" height="420" loading="lazy" src="images/emolevy.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        ASUS TUF Gaming B850-E WiFi
+       </h3>
+       <p>
+        Kuvassa on ASUS TUF Gaming B850-E WiFi -emolevy. Sen keskellä näkyy prosessorikanta, ja vieressä ovat pitkät RAM-muistin paikat. Alempana näkyy paikkoja esimerkiksi näytönohjaimelle ja SSD-asemille.
+       </p>
+       <ul>
+        <li>
+         AM5-kanta AMD Ryzen -prosessoreille
+        </li>
+        <li>
+         DDR5-muistipaikat
+        </li>
+        <li>
+         PCIe- ja M.2-liitäntöjä
+        </li>
+       </ul>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: Prosessorikanta. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="Prosessorikanta" height="420" loading="lazy" src="images/prosessorikanta.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        Prosessorikanta
+       </h3>
+       <p>
+        Prosessorikanta on emolevyn paikka, johon prosessori kiinnitetään. Kuvassa näkyvät kannan pienet metalliset koskettimet. Niiden kautta prosessori saa yhteyden muuhun tietokoneeseen. Eri prosessorit tarvitsevat erilaisen kannan.
+       </p>
+       <ul>
+        <li>
+         AMD AM5 ja Intel LGA1851 ovat eri kantatyyppejä
+        </li>
+        <li>
+         Prosessorin täytyy sopia emolevyn kantaan
+        </li>
+       </ul>
+       <p class="small">
+        Kuva havainnollistaa prosessorikantaa, ei tiettyä uutta emolevymallia.
+       </p>
+      </div>
+     </article>
+    </div>
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Miksi prosessorikanta on tärkeä?
+     </h2>
+     <p>
+      Emolevyn prosessorikanta määrää, minkä tyyppinen prosessori siihen sopii. Esimerkiksi AMD AM5 ja Intel LGA1851 eivät ole keskenään yhteensopivia. Tämä on hyvä tietää, vaikka et olisi itse kokoamassa tietokonetta.
+     </p>
+    </section>
+   </div>
+  </main>
+  <!-- ALATUNNISTE: valmistajien linkit ja lahdesivun linkki. -->
+  <footer>
+   <div class="wrap">
+    <p>
+     Tietokoneen komponenttien maailma
+    </p>
+    <p>
+     Lisätietoa:
+     <a href="https://www.amd.com/">
+      AMD
+     </a>
+     ·
+     <a href="https://www.intel.com/">
+      Intel
+     </a>
+     ·
+     <a href="https://www.nvidia.com/">
+      NVIDIA
+     </a>
+    </p>
+    <p>
+     <a href="lahteet.html">
+      Tietolähteet: Wikipedia ja valmistajat
+     </a>
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

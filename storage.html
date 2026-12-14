@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fi">
+ <!-- SIVUN ASETUKSET: kieli, merkisto, mobiilin nayttokoko, otsikko ja CSS-tyylitiedosto. -->
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Tietokoneen osien maailma: SSD ja HDD" name="description"/>
+  <title>
+   SSD ja HDD | Tietokoneen komponenttien maailma
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Siirry sisältöön
+  </a>
+  <!-- YLAPALKKI: sama navigaatio kaikilla sivuilla; linkit avaavat eri HTML-tiedostot. -->
+  <header class="site-header">
+   <nav aria-label="Päänavigaatio" class="wrap nav">
+    <a class="brand" href="index.html">
+     Tietokoneen komponenttien maailma
+    </a>
+    <div class="links">
+     <a href="index.html">
+      Etusivu
+     </a>
+     <a href="processors.html">
+      Prosessorit
+     </a>
+     <a href="graphics.html">
+      Näytönohjaimet
+     </a>
+     <a href="motherboard.html">
+      Emolevyt
+     </a>
+     <a href="memory.html">
+      RAM-muisti
+     </a>
+     <a aria-current="page" href="storage.html">
+      SSD ja HDD
+     </a>
+     <a href="kokoaminen.html">
+      Tietokoneen kokoaminen
+     </a>
+    </div>
+   </nav>
+  </header>
+  <!-- PAASISALTO: sivun varsinainen tietosisalto alkaa tasta. -->
+  <main id="main">
+   <!-- ESITTELYALUE: sivun iso otsikko ja lyhyt kuvaus. -->
+   <section class="hero">
+    <div class="wrap">
+     <p class="eyebrow">
+      Tietokoneen osat helposti selitettynä
+     </p>
+     <h1>
+      SSD ja HDD
+     </h1>
+     <p class="lead">
+      Tallennuslaite on paikka, jossa tietokone säilyttää tiedostot. Sinne jäävät esimerkiksi valokuvat, pelit ja koulutyöt myös silloin, kun virta katkaistaan.
+     </p>
+    </div>
+   </section>
+   <!-- SISALTOKORTIT: komponenttien selitykset, kuvat ja ominaisuudet. -->
+   <div class="wrap content">
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Mitä tallennuslaite tekee?
+     </h2>
+     <p>
+      SSD ja HDD tekevät saman perusasian, mutta eri tavalla. SSD tallentaa tiedot muistipiireihin eikä tarvitse liikkuvia osia. Siksi se pystyy yleensä avaamaan tiedostoja ja lataamaan pelejä nopeasti. Perinteisen HDD-kiintolevyn sisällä taas pyörii magneettisia levyjä, joiden pinnalta tietoa luetaan. HDD voi olla hyvä vaihtoehto silloin, kun tarvitaan paljon tallennustilaa. NVMe ja mSATA ovat erilaisia SSD-ratkaisuja, eivät omia tiedostotyyppejään.
+     </p>
+    </section>
+    <!-- KORTTIRUUDUKKO: CSS asettelee kortit vierekkain tai puhelimella allekkain. -->
+    <div class="grid">
+     <!-- TIETOKORTTI: mSATA SSD. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="mSATA SSD" height="420" loading="lazy" src="images/sata ssd.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        mSATA SSD
+       </h3>
+       <p>
+        Kuvassa on Kingston KC600 mSATA SSD. Se on pieni tallennusasema, joka käyttää SATA-tekniikkaa. mSATA on eri liitäntä kuin uudemmissa M.2-asemissa, vaikka molemmat ovat pieniä piirilevyjä.
+       </p>
+       <ul>
+        <li>
+         Tallentaa tiedot muistipiireihin
+        </li>
+        <li>
+         mSATA-liitäntä eroaa M.2-liitännästä
+        </li>
+        <li>
+         Ei sisällä pyöriviä levyjä
+        </li>
+       </ul>
+       <p class="small">
+        Kuva esittää mSATA-asemaa, ei 2,5 tuuman SATA SSD:tä.
+       </p>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: NVMe SSD. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="NVMe SSD" height="420" loading="lazy" src="images/nvme.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        NVMe SSD
+       </h3>
+       <p>
+        Kuvassa on Patriot P410 NVMe SSD. Se on pieni M.2-mallinen tallennusasema, joka käyttää nopeaa PCIe-yhteyttä. Tällaiselle asemalle voi tallentaa käyttöjärjestelmän, pelit ja muut tiedostot.
+       </p>
+       <ul>
+        <li>
+         Usein pieni M.2-kortti
+        </li>
+        <li>
+         Käyttää PCIe-yhteyttä
+        </li>
+        <li>
+         Nopea ohjelmien ja pelien lataaminen
+        </li>
+       </ul>
+      </div>
+     </article>
+     <!-- TIETOKORTTI: HDD-kiintolevy. Valmistajakohtainen CSS-luokka voi muuttaa taustavarin. -->
+     <article class="card">
+      <!-- TUOTEKUVA: src kertoo kuvatiedoston sijainnin images-kansiossa, alt kuvailee kuvan. -->
+      <img alt="HDD-kiintolevy" height="420" loading="lazy" src="images/HDD.jpg" width="600"/>
+      <div class="card-content">
+       <h3>
+        HDD-kiintolevy
+       </h3>
+       <p>
+        Kuvassa on Seagate BarraCuda -kiintolevy. Sen kotelon sisällä pyörii levyjä, joille tieto tallennetaan magneettisesti. HDD on usein hyvä ratkaisu silloin, kun halutaan paljon tallennustilaa.
+       </p>
+       <ul>
+        <li>
+         Usein edullinen tapa saada paljon tallennustilaa
+        </li>
+        <li>
+         Sisältää liikkuvia osia
+        </li>
+        <li>
+         Tavallisesti hitaampi kuin SSD
+        </li>
+       </ul>
+      </div>
+     </article>
+    </div>
+    <!-- SELITYSOSIO: kertoo komponentin toiminnan tavallisella kielella. -->
+    <section class="explain">
+     <h2>
+      Miksi NVMe SSD ja mSATA SSD ovat erilaisia?
+     </h2>
+     <p>
+      Molemmat ovat SSD-asemia, mutta niiden liitännät ja tiedonsiirtotavat eroavat toisistaan. mSATA käyttää SATA-tekniikkaa. NVMe-asemat käyttävät yleensä PCIe-yhteyttä, joka mahdollistaa suuremmat siirtonopeudet. Molemmat säilyttävät tiedot myös ilman sähköä.
+     </p>
+    </section>
+   </div>
+  </main>
+  <!-- ALATUNNISTE: valmistajien linkit ja lahdesivun linkki. -->
+  <footer>
+   <div class="wrap">
+    <p>
+     Tietokoneen komponenttien maailma
+    </p>
+    <p>
+     Lisätietoa:
+     <a href="https://www.amd.com/">
+      AMD
+     </a>
+     ·
+     <a href="https://www.intel.com/">
+      Intel
+     </a>
+     ·
+     <a href="https://www.nvidia.com/">
+      NVIDIA
+     </a>
+    </p>
+    <p>
+     <a href="lahteet.html">
+      Tietolähteet: Wikipedia ja valmistajat
+     </a>
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>
